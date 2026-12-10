@@ -1,0 +1,7 @@
+sudo mcfw add 1.2.3.4 juan     # añadir un amigo (el nombre es opcional)
+sudo mcfw del 1.2.3.4          # quitarlo
+sudo mcfw list                 # ver la lista
+sudo mcfw status               # ver lo que hay cargado ahora mismo en nftables
+sudo mcfw off                  # cerrar el puerto para todos
+sudo mcfw on                   # reabrirlo con la lista guardada
+sudo mcfw reset                # recargar todo desde el archivo (si algo se desajusta)
