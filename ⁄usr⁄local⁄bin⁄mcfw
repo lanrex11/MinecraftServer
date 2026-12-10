@@ -1,0 +1,56 @@
+#!/bin/bash
+set -e
+DIR=/etc/mcfw
+LIST=$DIR/amigos.txt
+DEF=$DIR/amigos.nft
+CONF=/etc/nftables.conf
+PLACEHOLDER=192.0.2.1   # IP de documentación; nft no admite un set vacío en define
+
+[ "$EUID" -eq 0 ] || { echo "Ejecuta con sudo"; exit 1; }
+mkdir -p "$DIR"; touch "$LIST"
+
+apply() {
+  local ips
+  if [ "$1" = off ]; then
+    ips=$PLACEHOLDER
+  else
+    ips=$( { echo $PLACEHOLDER; awk '/^[0-9]/ {print $1}' "$LIST"; } | paste -sd, - | sed 's/,/, /g')
+  fi
+  echo "define AMIGOS = { $ips }" > "$DEF"
+  nft -c -f "$CONF" && nft -f "$CONF"
+}
+
+valid_ip() { [[ $1 =~ ^([0-9]{1,3}\.){3}[0-9]{1,3}$ ]]; }
+
+case "$1" in
+  add)
+    valid_ip "$2" || { echo "Uso: mcfw add IP [nombre]"; exit 1; }
+    awk -v ip="$2" '$1==ip {f=1} END {exit !f}' "$LIST" && { echo "Ya existe"; exit 0; }
+    echo "$2 ${*:3}" >> "$LIST"
+    apply
+    echo "Añadida $2"
+    ;;
+  del)
+    valid_ip "$2" || { echo "Uso: mcfw del IP"; exit 1; }
+    awk -v ip="$2" '$1!=ip' "$LIST" > "$LIST.tmp" && mv "$LIST.tmp" "$LIST"
+    apply
+    echo "Eliminada $2"
+    ;;
+  list)
+    cat "$LIST"
+    ;;
+  on|reset)
+    apply
+    echo "Firewall recargado desde $LIST"
+    ;;
+  off)
+    apply off
+    echo "Puerto cerrado para todos (la lista se conserva; usa 'mcfw on' para reabrir)"
+    ;;
+  status)
+    nft list set inet filter amigos
+    ;;
+  *)
+    echo "Uso: mcfw {add IP [nombre] | del IP | list | on | off | reset | status}"
+    ;;
+esac
