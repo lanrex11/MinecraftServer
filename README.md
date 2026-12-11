@@ -2,7 +2,7 @@
 
 -Ejecutar servidor:
 ```bash
-/usr/lib/jvm/java-27-openjdk/bin/java -Xmx4G -Xms4G -jar server.jar
+/usr/lib/jvm/java-27-openjdk/bin/java -Dsun.java2d.uiScale=2.0 -Xmx10G -Xms10G -jar server.jar
 ```
  
 Herramienta rápida para gestionar el acceso al puerto desde `nftables` permitiendo o bloqueando IPs concretas.
