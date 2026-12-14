@@ -1,63 +1,27 @@
-[16:33:49] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[16:33:51] [Worker-Main-9/INFO]: Loaded 1919 advancements
-[16:33:52] [Server thread/INFO]: Starting minecraft server version 26.4
-[16:33:52] [Server thread/INFO]: Loading properties
-[16:33:52] [Server thread/INFO]: Default game type: SURVIVAL
-[16:33:52] [Server thread/INFO]: Starting Minecraft server on *:25565
-[16:33:52] [Server thread/INFO]: Preparing level "world"
-[16:33:52] [Server thread/INFO]: Loading 0 persistent chunks...
-[16:33:52] [Server thread/INFO]: Preparing spawn area: 100%
-[16:33:52] [Server thread/INFO]: Time elapsed: 17 ms
-[16:33:52] [Server thread/INFO]: Done (0.508s)! For help, type "help"
-[16:33:52] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[16:33:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[16:33:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[16:33:56] [Server thread/INFO]: /88.14.34.187:57962 lost connection: Disconnected
-[16:34:43] [Server thread/INFO]: /88.14.34.187:53161 lost connection: Disconnected
-[16:34:53] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[16:35:34] [Server thread/INFO]: /88.14.34.187:53164 lost connection: Disconnected
-[16:35:51] [Server thread/INFO]: /88.14.34.187:53167 lost connection: Disconnected
-[16:35:58] [User Authenticator #1/INFO]: UUID of player lanrex11 is dff3a9eb-12ab-4d5c-8c3b-a4ffb9dbd934
-[16:36:00] [Server thread/INFO]: lanrex11[/192.168.1.106:37710] logged in with entity id 43 at (-1244.4966905059293, 82.0, -3515.589059334103)
-[16:36:00] [Server thread/INFO]: System chat: lanrex11 joined the game
-[16:36:11] [Server thread/INFO]: lanrex11 lost connection: Disconnected
-[16:36:11] [Server thread/INFO]: System chat: lanrex11 left the game
-[16:36:50] [Server thread/INFO]: /88.14.34.187:53171 lost connection: Disconnected
-[16:36:56] [Server thread/INFO]: /88.14.34.187:53175 lost connection: Disconnected
-[16:37:11] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[16:38:13] [Server thread/INFO]: /88.14.34.187:53184 lost connection: Disconnected
-[16:38:14] [Server thread/INFO]: /88.14.34.187:53185 lost connection: Disconnected
-[16:38:19] [Server thread/INFO]: /88.14.34.187:53187 lost connection: Disconnected
-[16:38:24] [Server thread/INFO]: /88.14.34.187:53191 lost connection: Disconnected
-[16:38:31] [Server thread/INFO]: /88.14.34.187:53194 lost connection: Disconnected
-[16:39:27] [Server thread/INFO]: /88.14.34.187:62085 lost connection: Disconnected
-[16:39:41] [Server thread/INFO]: /88.14.34.187:62088 lost connection: Disconnected
-[16:39:44] [Server thread/INFO]: /88.14.34.187:62089 lost connection: Disconnected
-[16:42:59] [User Authenticator #2/INFO]: UUID of player Danimon356 is 8263038b-f4e6-4f03-940d-058983b76ffa
-[16:43:00] [Server thread/INFO]: Danimon356[/88.14.34.187:53057] logged in with entity id 339 at (-65.5, 67.0, 95.5)
-[16:43:00] [Server thread/INFO]: System chat: Danimon356 joined the game
-[16:43:10] [User Authenticator #3/INFO]: UUID of player lanrex11 is dff3a9eb-12ab-4d5c-8c3b-a4ffb9dbd934
-[16:43:10] [Server thread/INFO]: lanrex11[/192.168.1.106:45296] logged in with entity id 1389 at (-1244.7300665941336, 82.0, -3514.928584519079)
-[16:43:10] [Server thread/INFO]: System chat: lanrex11 joined the game
-[16:43:23] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:43:27] [Server thread/INFO]: Player Danimon356 standing on air - force-sending blocks below
-[16:43:36] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:43:37] [Server thread/INFO]: Player Danimon356 standing on air - force-sending blocks below
-[16:43:48] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:43:50] [Server thread/INFO]: Danimon356 lost connection: Disconnected
-[16:43:50] [Server thread/INFO]: System chat: Danimon356 left the game
-[16:43:59] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:44:13] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:44:24] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:44:36] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:44:46] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:44:59] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:45:41] [Server thread/INFO]: lanrex11 lost connection: Disconnected
-[16:45:41] [Server thread/INFO]: System chat: lanrex11 left the game
-[16:46:41] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[16:50:54] [Server thread/INFO]: Stopping server
-[16:50:54] [Server thread/INFO]: Saving players
-[16:50:54] [Server thread/INFO]: Saving worlds
-[16:50:54] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[16:50:54] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[16:50:54] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[22:33:58] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[22:33:59] [Worker-Main-11/INFO]: Loaded 1919 advancements
+[22:34:00] [Server thread/INFO]: Starting minecraft server version 26.4
+[22:34:00] [Server thread/INFO]: Loading properties
+[22:34:00] [Server thread/INFO]: Default game type: SURVIVAL
+[22:34:00] [Server thread/INFO]: Starting Minecraft server on *:25565
+[22:34:00] [Server thread/INFO]: Preparing level "world"
+[22:34:00] [Server thread/INFO]: Loading 0 persistent chunks...
+[22:34:00] [Server thread/INFO]: Preparing spawn area: 100%
+[22:34:00] [Server thread/INFO]: Time elapsed: 15 ms
+[22:34:00] [Server thread/INFO]: Done (0.465s)! For help, type "help"
+[22:34:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[22:34:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[22:34:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[22:34:26] [User Authenticator #1/INFO]: UUID of player lanrex11 is dff3a9eb-12ab-4d5c-8c3b-a4ffb9dbd934
+[22:34:27] [Server thread/INFO]: lanrex11[/127.0.0.1:45372] logged in with entity id 50 at (-1241.7526414079855, 83.0, -3514.560570788908)
+[22:34:27] [Server thread/INFO]: System chat: lanrex11 joined the game
+[22:34:53] [Server thread/INFO]: lanrex11 lost connection: Disconnected
+[22:34:53] [Server thread/INFO]: System chat: lanrex11 left the game
+[22:35:53] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[22:35:54] [Server thread/INFO]: System chat: Stopping the server
+[22:35:55] [Server thread/INFO]: Stopping server
+[22:35:55] [Server thread/INFO]: Saving players
+[22:35:55] [Server thread/INFO]: Saving worlds
+[22:35:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[22:35:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[22:35:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether

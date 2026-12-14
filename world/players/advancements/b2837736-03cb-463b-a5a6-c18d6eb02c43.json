@@ -23,6 +23,7 @@
       "minecraft:frozen_ocean": "2026-12-12 23:28:03 +0100",
       "minecraft:frozen_river": "2026-12-11 15:13:44 +0100",
       "minecraft:ice_caves": "2026-12-11 16:00:35 +0100",
+      "minecraft:deep_dark": "2026-12-14 19:41:48 +0100",
       "minecraft:ocean": "2026-12-12 23:47:10 +0100",
       "minecraft:cherry_grove": "2026-12-13 00:15:08 +0100",
       "minecraft:sunflower_plains": "2026-12-13 00:14:57 +0100",
@@ -70,7 +71,8 @@
       "minecraft:spider": "2026-12-11 14:48:43 +0100",
       "minecraft:zombie": "2026-12-11 14:47:43 +0100",
       "minecraft:creeper": "2026-12-11 15:13:30 +0100",
-      "minecraft:drowned": "2026-12-11 16:16:29 +0100"
+      "minecraft:drowned": "2026-12-11 16:16:29 +0100",
+      "minecraft:zombie_villager": "2026-12-14 19:47:24 +0100"
     },
     "done": false
   },
@@ -222,7 +224,9 @@
     "criteria": {
       "cooked_porkchop": "2026-12-11 15:44:23 +0100",
       "bread": "2026-12-12 23:53:19 +0100",
+      "cooked_chicken": "2026-12-14 19:18:16 +0100",
       "rotten_flesh": "2026-12-11 14:49:21 +0100",
+      "cooked_mutton": "2026-12-14 18:51:00 +0100",
       "sweet_berries": "2026-12-12 23:29:00 +0100",
       "baked_potato": "2026-12-11 16:27:01 +0100",
       "cooked_salmon": "2026-12-12 23:40:00 +0100"
@@ -1705,9 +1709,129 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/golden_dandelion": {
+    "criteria": {
+      "has_gold_nugget": "2026-12-12 23:58:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_ingot_from_nuggets": {
+    "criteria": {
+      "has_gold_nugget": "2026-12-12 23:58:22 +0100"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/birch_planks": {
     "criteria": {
       "has_logs": "2026-12-12 23:58:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_wood": {
+    "criteria": {
+      "has_log": "2026-12-12 23:58:38 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_ingot_from_nuggets": {
+    "criteria": {
+      "has_iron_nugget": "2026-12-13 00:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/dried_kelp_from_campfire_cooking": {
+    "criteria": {
+      "has_kelp": "2026-12-13 00:06:50 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/dried_kelp_from_smelting": {
+    "criteria": {
+      "has_kelp": "2026-12-13 00:06:50 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/dried_kelp_from_smoking": {
+    "criteria": {
+      "has_kelp": "2026-12-13 00:06:50 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/poplar_planks": {
+    "criteria": {
+      "has_logs": "2026-12-13 00:13:12 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/poplar_wood": {
+    "criteria": {
+      "has_log": "2026-12-13 00:13:12 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/poplar_slab": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:13:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/poplar_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:13:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/poplar_fence": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:13:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/poplar_sign": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:13:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/poplar_button": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:13:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/poplar_door": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:13:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/poplar_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:13:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/poplar_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:13:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/poplar_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:13:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pink_dye_from_pink_petals": {
+    "criteria": {
+      "has_pink_petals": "2026-12-13 00:16:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/yellow_dye_from_sunflower": {
+    "criteria": {
+      "has_sunflower": "2026-12-13 00:18:46 +0100"
     },
     "done": true
   },
@@ -1723,9 +1847,87 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/birch_wood": {
+  "minecraft:recipes/decorations/birch_fence": {
     "criteria": {
-      "has_log": "2026-12-12 23:58:38 +0100"
+      "has_planks": "2026-12-13 00:22:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/birch_sign": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:22:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_button": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:22:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_door": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:22:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:22:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:22:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-13 00:22:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dropper": {
+    "criteria": {
+      "has_redstone": "2026-12-13 00:28:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/note_block": {
+    "criteria": {
+      "has_redstone": "2026-12-13 00:28:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/piston": {
+    "criteria": {
+      "has_redstone": "2026-12-13 00:28:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_block": {
+    "criteria": {
+      "has_redstone": "2026-12-13 00:28:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_torch": {
+    "criteria": {
+      "has_redstone": "2026-12-13 00:28:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/clock": {
+    "criteria": {
+      "has_redstone": "2026-12-13 00:28:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/compass": {
+    "criteria": {
+      "has_redstone": "2026-12-13 00:28:21 +0100"
     },
     "done": true
   },
@@ -1801,18 +2003,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/diamond_block": {
-    "criteria": {
-      "has_diamond": "2026-12-13 00:42:17 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/dripstone_block": {
-    "criteria": {
-      "has_pointed_dripstone": "2026-12-13 00:45:48 +0100"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/polished_deepslate": {
     "criteria": {
       "has_cobbled_deepslate": "2026-12-13 00:41:16 +0100"
@@ -1837,27 +2027,39 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/poplar_planks": {
+  "minecraft:recipes/decorations/cobbled_deepslate_wall": {
     "criteria": {
-      "has_logs": "2026-12-13 00:13:12 +0100"
+      "has_cobbled_deepslate": "2026-12-13 00:41:16 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/poplar_slab": {
+  "minecraft:recipes/decorations/cobbled_deepslate_wall_from_cobbled_deepslate_stonecutting": {
     "criteria": {
-      "has_planks": "2026-12-13 00:13:22 +0100"
+      "has_cobbled_deepslate": "2026-12-13 00:41:16 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/poplar_stairs": {
+  "minecraft:recipes/decorations/deepslate_brick_wall_from_cobbled_deepslate_stonecutting": {
     "criteria": {
-      "has_planks": "2026-12-13 00:13:22 +0100"
+      "has_cobbled_deepslate": "2026-12-13 00:41:16 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/poplar_wood": {
+  "minecraft:recipes/decorations/deepslate_tile_wall_from_cobbled_deepslate_stonecutting": {
     "criteria": {
-      "has_log": "2026-12-13 00:13:12 +0100"
+      "has_cobbled_deepslate": "2026-12-13 00:41:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_deepslate_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-13 00:41:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diamond_block": {
+    "criteria": {
+      "has_diamond": "2026-12-13 00:42:17 +0100"
     },
     "done": true
   },
@@ -1897,225 +2099,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/birch_fence": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:22:52 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/birch_sign": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:22:52 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/cobbled_deepslate_wall": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-13 00:41:16 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/cobbled_deepslate_wall_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-13 00:41:16 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/deepslate_brick_wall_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-13 00:41:16 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/deepslate_tile_wall_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-13 00:41:16 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/golden_dandelion": {
-    "criteria": {
-      "has_gold_nugget": "2026-12-12 23:58:22 +0100"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/jukebox": {
     "criteria": {
       "has_diamond": "2026-12-13 00:42:17 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/polished_deepslate_wall_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-13 00:41:16 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/poplar_fence": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:13:22 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/poplar_sign": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:13:22 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/dried_kelp_from_campfire_cooking": {
-    "criteria": {
-      "has_kelp": "2026-12-13 00:06:50 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/dried_kelp_from_smelting": {
-    "criteria": {
-      "has_kelp": "2026-12-13 00:06:50 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/dried_kelp_from_smoking": {
-    "criteria": {
-      "has_kelp": "2026-12-13 00:06:50 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/firework_rocket_simple": {
-    "criteria": {
-      "has_gunpowder": "2026-12-13 00:47:24 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/gold_ingot_from_nuggets": {
-    "criteria": {
-      "has_gold_nugget": "2026-12-12 23:58:22 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/iron_ingot_from_nuggets": {
-    "criteria": {
-      "has_iron_nugget": "2026-12-13 00:04:01 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/pink_dye_from_pink_petals": {
-    "criteria": {
-      "has_pink_petals": "2026-12-13 00:16:09 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/yellow_dye_from_sunflower": {
-    "criteria": {
-      "has_sunflower": "2026-12-13 00:18:46 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/birch_button": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:22:52 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/birch_door": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:22:52 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/birch_fence_gate": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:22:52 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/birch_pressure_plate": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:22:52 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/birch_trapdoor": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:22:52 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/dropper": {
-    "criteria": {
-      "has_redstone": "2026-12-13 00:28:21 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/note_block": {
-    "criteria": {
-      "has_redstone": "2026-12-13 00:28:21 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/piston": {
-    "criteria": {
-      "has_redstone": "2026-12-13 00:28:21 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/poplar_button": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:13:22 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/poplar_door": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:13:22 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/poplar_fence_gate": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:13:22 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/poplar_pressure_plate": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:13:22 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/poplar_trapdoor": {
-    "criteria": {
-      "has_planks": "2026-12-13 00:13:22 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/redstone_block": {
-    "criteria": {
-      "has_redstone": "2026-12-13 00:28:21 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/redstone_torch": {
-    "criteria": {
-      "has_redstone": "2026-12-13 00:28:21 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/tnt": {
-    "criteria": {
-      "has_gunpowder": "2026-12-13 00:47:24 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/tools/clock": {
-    "criteria": {
-      "has_redstone": "2026-12-13 00:28:21 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/tools/compass": {
-    "criteria": {
-      "has_redstone": "2026-12-13 00:28:21 +0100"
     },
     "done": true
   },
@@ -2146,6 +2132,270 @@
   "minecraft:story/mine_diamond": {
     "criteria": {
       "diamond": "2026-12-13 00:42:17 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dripstone_block": {
+    "criteria": {
+      "has_pointed_dripstone": "2026-12-13 00:45:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/firework_rocket_simple": {
+    "criteria": {
+      "has_gunpowder": "2026-12-13 00:47:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/tnt": {
+    "criteria": {
+      "has_gunpowder": "2026-12-13 00:47:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-12-14 18:58:51 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dispenser": {
+    "criteria": {
+      "has_bow": "2026-12-14 18:59:53 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/fletching_table": {
+    "criteria": {
+      "has_flint": "2026-12-14 19:08:02 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/flint_and_steel": {
+    "criteria": {
+      "has_flint": "2026-12-14 19:08:02 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_tuff_bricks_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_tuff_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/gold_block": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff_slab_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff_stairs_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_brick_slab_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_brick_stairs_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_bricks_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_slab": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_slab_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_stairs": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_stairs_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_boots": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_chestplate": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_helmet": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_leggings": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_spear": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_sword": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/glow_item_frame": {
+    "criteria": {
+      "has_glow_ink_sac": "2026-12-14 19:28:49 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_tuff_wall_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/tuff_brick_wall_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/tuff_wall": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/tuff_wall_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-14 19:20:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/golden_apple": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget_from_blasting": {
+    "criteria": {
+      "has_golden_boots": "2026-12-14 19:55:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget_from_smelting": {
+    "criteria": {
+      "has_golden_boots": "2026-12-14 19:55:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/light_weighted_pressure_plate": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_axe": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_hoe": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_pickaxe": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_shovel": {
+    "criteria": {
+      "has_gold_ingot": "2026-12-14 20:03:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/activator_rail": {
+    "criteria": {
+      "has_rail": "2026-12-14 19:38:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/detector_rail": {
+    "criteria": {
+      "has_rail": "2026-12-14 19:38:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/powered_rail": {
+    "criteria": {
+      "has_rail": "2026-12-14 19:38:40 +0100"
     },
     "done": true
   },

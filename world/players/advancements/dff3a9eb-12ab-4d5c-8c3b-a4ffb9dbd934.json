@@ -2259,5 +2259,269 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/calcite_pillar": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/calcite_pillar_from_calcite_stonecutting": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/calcite_slab": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/calcite_slab_from_calcite_stonecutting": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/calcite_stairs": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/calcite_stairs_from_calcite_stonecutting": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_calcite": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_calcite_brick_slab_from_calcite_stonecutting": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_calcite_brick_stairs_from_calcite_stonecutting": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_calcite_bricks_from_calcite_stonecutting": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_calcite_from_calcite_stonecutting": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_calcite_slab_from_calcite_stonecutting": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_calcite_stairs_from_calcite_stonecutting": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/calcite_wall": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/calcite_wall_from_calcite_stonecutting": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_calcite_brick_wall_from_calcite_stonecutting": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_calcite_wall_from_calcite_stonecutting": {
+    "criteria": {
+      "has_calcite": "2026-12-14 18:58:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato": {
+    "criteria": {
+      "has_potato": "2026-12-14 18:58:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato_from_campfire_cooking": {
+    "criteria": {
+      "has_potato": "2026-12-14 18:58:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato_from_smoking": {
+    "criteria": {
+      "has_potato": "2026-12-14 18:58:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/firework_rocket_simple": {
+    "criteria": {
+      "has_gunpowder": "2026-12-14 18:58:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/tnt": {
+    "criteria": {
+      "has_gunpowder": "2026-12-14 18:58:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-12-14 19:04:50 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_campfire_cooking": {
+    "criteria": {
+      "has_porkchop": "2026-12-14 19:17:19 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_smoking": {
+    "criteria": {
+      "has_porkchop": "2026-12-14 19:17:19 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_slab": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-12-14 19:41:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_slab_from_mossy_cobblestone_stonecutting": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-12-14 19:41:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_stairs": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-12-14 19:41:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_stairs_from_mossy_cobblestone_stonecutting": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-12-14 19:41:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/mossy_cobblestone_wall": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-12-14 19:41:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/mossy_cobblestone_wall_from_mossy_cobblestone_stonecutting": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-12-14 19:41:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_slab": {
+    "criteria": {
+      "has_planks": "2026-12-14 19:42:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-14 19:42:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/birch_fence": {
+    "criteria": {
+      "has_planks": "2026-12-14 19:42:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/birch_sign": {
+    "criteria": {
+      "has_planks": "2026-12-14 19:42:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_button": {
+    "criteria": {
+      "has_planks": "2026-12-14 19:42:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_door": {
+    "criteria": {
+      "has_planks": "2026-12-14 19:42:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-14 19:42:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-14 19:42:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-14 19:42:43 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/activator_rail": {
+    "criteria": {
+      "has_rail": "2026-12-14 19:52:28 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/detector_rail": {
+    "criteria": {
+      "has_rail": "2026-12-14 19:52:28 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/powered_rail": {
+    "criteria": {
+      "has_rail": "2026-12-14 19:52:28 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/lapis_lazuli": {
+    "criteria": {
+      "has_lapis_block": "2026-12-14 20:07:36 +0100"
+    },
+    "done": true
+  },
   "DataVersion": 5136
 }
