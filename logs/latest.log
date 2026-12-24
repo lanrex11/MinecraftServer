@@ -1,73 +1,326 @@
-[16:00:40] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[16:00:41] [Worker-Main-3/INFO]: Loaded 1919 advancements
-[16:00:42] [Server thread/INFO]: Starting minecraft server version 26.4
-[16:00:42] [Server thread/INFO]: Loading properties
-[16:00:42] [Server thread/INFO]: Default game type: SURVIVAL
-[16:00:42] [Server thread/INFO]: Starting Minecraft server on *:25565
-[16:00:42] [Server thread/INFO]: Preparing level "world"
-[16:00:42] [Server thread/INFO]: Loading 0 persistent chunks...
-[16:00:42] [Server thread/INFO]: Preparing spawn area: 100%
-[16:00:42] [Server thread/INFO]: Time elapsed: 13 ms
-[16:00:42] [Server thread/INFO]: Done (0.253s)! For help, type "help"
-[16:00:42] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[16:00:42] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[16:00:42] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[16:00:46] [User Authenticator #1/INFO]: UUID of player lanrex11 is dff3a9eb-12ab-4d5c-8c3b-a4ffb9dbd934
-[16:00:47] [Server thread/INFO]: lanrex11[/127.0.0.1:40640] logged in with entity id 77 at (-1251.7942917309497, 107.0, -3770.5895505811823)
-[16:00:47] [Server thread/INFO]: System chat: lanrex11 joined the game
-[16:01:04] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:04:59] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:10:09] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:10:31] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:14:50] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:15:04] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:15:27] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:15:44] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:17:00] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:17:15] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:17:51] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:19:04] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:19:15] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:19:26] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:19:37] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:19:47] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:21:48] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:22:04] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:22:08] [Server thread/INFO]: <lanrex11> ZZZZZZZZZZZZ
-[16:22:25] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:22:38] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:22:50] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:23:00] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:23:12] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:23:22] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:23:33] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:23:43] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:24:06] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:24:26] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:24:57] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:25:43] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:25:54] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:26:12] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:26:28] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:27:05] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:27:20] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:27:58] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
-[16:28:03] [Server thread/INFO]: lanrex11 lost connection: Disconnected
-[16:28:03] [Server thread/INFO]: System chat: lanrex11 left the game
-[16:29:03] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[16:43:27] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 19995ms or 399 ticks behind
-[22:11:27] [Server console handler/ERROR]: Exception handling console input
-java.io.IOException: Error de entrada/salida
-	at java.base/java.io.FileInputStream.readBytes(Native Method)
-	at java.base/java.io.FileInputStream.read(FileInputStream.java:281)
-	at java.base/java.lang.System$In.read(System.java:1871)
-	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:328)
-	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:388)
-	at java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:279)
-	at java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:322)
-	at java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:186)
-	at java.base/java.io.InputStreamReader.read(InputStreamReader.java:183)
-	at java.base/java.io.BufferedReader.fill(BufferedReader.java:166)
-	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:333)
-	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:400)
-	at net.minecraft.server.dedicated.DedicatedServer$1.run(DedicatedServer.java:149)
+[00:00:06] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:00:28] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:00:40] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:00:52] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:01:03] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:01:04] [Server thread/INFO]: System chat: Unknown or incomplete command. See below for error
+[00:01:04] [Server thread/INFO]: System chat: SEED<--[HERE]
+[00:01:06] [Server thread/INFO]: System chat: Seed: [3784926567584985997]
+[00:01:33] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:03:21] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:03:33] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:03:48] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:04:47] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:05:11] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:05:21] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:05:28] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:05:32] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:06:01] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:06:12] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:06:35] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:06:57] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:06:57] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:07:07] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:07:21] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:07:44] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:07:46] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:07:59] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:08:01] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:08:27] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:08:31] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:08:49] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:08:55] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:08:59] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:09:17] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:09:19] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:09:30] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:09:31] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:09:41] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:09:57] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:09:59] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:10:09] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:10:11] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:10:22] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:10:35] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:10:41] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:11:00] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:11:06] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:11:15] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:11:25] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:11:49] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:12:00] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:12:02] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:12:11] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:12:12] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:12:26] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:12:26] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:12:38] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:12:50] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:13:00] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:13:14] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:13:19] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:13:28] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:13:32] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:13:39] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:13:58] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:14:05] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:14:08] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:14:15] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:14:19] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:14:30] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:14:32] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:14:46] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:14:50] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:14:57] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:15:00] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:15:10] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:15:14] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:15:25] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:15:25] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:15:46] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:15:47] [Server thread/INFO]: Villager Villager['Villager'/10232, l='ServerLevel[world]', x=-1925.38, y=63.56, z=-4788.70] died, message: 'Villager suffocated in a wall'
+[00:15:49] [Server thread/INFO]: Villager Villager['Villager'/10237, l='ServerLevel[world]', x=-1952.63, y=64.00, z=-4795.28] died, message: 'Villager suffocated in a wall'
+[00:15:52] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:15:56] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:16:08] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:16:21] [Server thread/INFO]: <lanrex11> zzzzzzzzzzzzz
+[00:16:26] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:16:38] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:17:01] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:17:24] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:17:36] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:17:54] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:18:21] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:18:28] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:18:32] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:18:43] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:18:49] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:18:53] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:19:07] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:19:15] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:19:18] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:19:41] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:20:03] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:20:09] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:20:28] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:20:36] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:20:50] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:20:50] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:21:04] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:21:14] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:21:26] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:21:34] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:21:41] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:22:01] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:22:36] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:22:38] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:22:49] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:22:49] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:23:00] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:23:02] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:23:13] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:23:17] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:23:24] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:23:28] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:23:34] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1781, y=76, z=-4961} BlockPos{x=-1739, y=91, z=-4967}
+[00:23:34] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1781, y=76, z=-4961} BlockPos{x=-1739, y=91, z=-4967}
+[00:23:34] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1781, y=76, z=-4961} BlockPos{x=-1739, y=91, z=-4967}
+[00:23:38] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:23:48] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:24:10] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:24:16] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:24:24] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:24:33] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:24:35] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:24:47] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:24:49] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:24:59] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:24:59] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:25:26] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:25:44] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:25:49] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:26:05] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:26:11] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:26:16] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:26:28] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:26:40] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:26:40] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:26:51] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:27:05] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:27:11] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:27:15] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:27:23] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:27:27] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:27:43] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:27:46] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:27:59] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:28:20] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:28:34] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:29:14] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:29:29] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:29:35] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:29:45] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:30:00] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:30:15] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:30:19] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:30:25] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:30:46] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:30:49] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:30:57] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:30:59] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:31:08] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:31:10] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:31:18] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:31:23] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:31:29] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:31:42] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:31:43] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:31:55] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:31:57] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:32:06] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:32:13] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:32:31] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:32:45] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:32:46] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:33:00] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:33:06] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:33:17] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:33:35] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:34:08] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:34:46] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:34:49] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:34:59] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:35:01] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:35:19] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:35:33] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:35:51] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:35:56] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:36:03] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:36:13] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:36:24] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:36:38] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:36:49] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:36:59] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:37:12] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:37:22] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:37:33] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:37:42] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:37:45] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:38:00] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:38:01] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:38:13] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:38:13] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:38:32] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:38:48] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:38:52] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:39:02] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:39:14] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:39:26] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:39:56] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:40:19] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:40:23] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:40:33] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:40:44] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:40:56] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:41:07] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:41:17] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:41:30] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:41:45] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:42:08] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:42:33] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:43:12] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:43:20] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1768, y=-41, z=-5064} BlockPos{x=-1767, y=-41, z=-5063}
+[00:43:24] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:43:39] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:43:44] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:43:53] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1770, y=-44, z=-5065} BlockPos{x=-1769, y=-44, z=-5066}
+[00:43:56] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:43:56] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1759, y=-46, z=-5053} BlockPos{x=-1758, y=-47, z=-5053}
+[00:44:18] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1777, y=-45, z=-5059} BlockPos{x=-1777, y=-46, z=-5059}
+[00:44:18] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1777, y=-45, z=-5059} BlockPos{x=-1777, y=-46, z=-5059}
+[00:44:19] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:44:20] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:44:27] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1785, y=-48, z=-5058} BlockPos{x=-1785, y=-47, z=-5058}
+[00:44:27] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1785, y=-48, z=-5058} BlockPos{x=-1785, y=-47, z=-5058}
+[00:44:29] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:44:31] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1784, y=-44, z=-5054} BlockPos{x=-1783, y=-44, z=-5054}
+[00:44:31] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1784, y=-44, z=-5054} BlockPos{x=-1783, y=-44, z=-5054}
+[00:44:31] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1784, y=-44, z=-5054} BlockPos{x=-1783, y=-44, z=-5054}
+[00:44:31] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1784, y=-44, z=-5054} BlockPos{x=-1783, y=-44, z=-5054}
+[00:44:31] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1784, y=-44, z=-5054} BlockPos{x=-1783, y=-44, z=-5054}
+[00:44:31] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1784, y=-44, z=-5054} BlockPos{x=-1783, y=-44, z=-5054}
+[00:44:31] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1784, y=-44, z=-5054} BlockPos{x=-1783, y=-44, z=-5054}
+[00:44:44] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:44:46] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1782, y=-42, z=-5052} BlockPos{x=-1777, y=-40, z=-5052}
+[00:44:53] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:44:56] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1788, y=-42, z=-5059} BlockPos{x=-1790, y=-46, z=-5065}
+[00:44:56] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1788, y=-42, z=-5059} BlockPos{x=-1790, y=-46, z=-5065}
+[00:45:01] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:45:05] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:45:17] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:45:34] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:45:39] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:45:49] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:45:56] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:46:00] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1773, y=-37, z=-5057} BlockPos{x=-1772, y=-38, z=-5057}
+[00:46:10] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:46:21] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:46:31] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:47:03] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:47:24] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:47:53] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:48:05] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:48:15] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:48:27] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:48:32] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:48:37] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:48:45] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:48:54] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:48:59] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:49:13] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:49:15] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:49:35] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:49:47] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:50:01] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:50:48] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:51:11] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:51:27] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:51:44] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:51:56] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:52:02] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-1797, y=-48, z=-5147} BlockPos{x=-1798, y=-47, z=-5146}
+[00:52:12] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:52:26] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:52:40] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:52:40] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:52:54] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:53:04] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:53:15] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:53:25] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:53:36] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:53:37] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:54:18] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:55:01] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:55:15] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:55:54] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:56:05] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:56:18] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:56:31] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:56:43] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:56:53] [Server thread/INFO]: Player WarCriminal696 standing on air - force-sending blocks below
+[00:59:05] [Server thread/INFO]: Player lanrex11 standing on air - force-sending blocks below
+[00:59:43] [Server thread/INFO]: lanrex11 lost connection: Disconnected
+[00:59:43] [Server thread/INFO]: System chat: lanrex11 left the game
+[00:59:45] [Server thread/INFO]: WarCriminal696 lost connection: Disconnected
+[00:59:45] [Server thread/INFO]: System chat: WarCriminal696 left the game
+[01:00:13] [User Authenticator #3/INFO]: UUID of player lanrex11 is dff3a9eb-12ab-4d5c-8c3b-a4ffb9dbd934
+[01:00:13] [Server thread/INFO]: lanrex11[/127.0.0.1:53952] logged in with entity id 25618 at (-1855.3666459218248, -55.0, -5335.733436151277)
+[01:00:13] [Server thread/INFO]: System chat: lanrex11 joined the game
+[01:00:28] [Server thread/INFO]: lanrex11 lost connection: Disconnected
+[01:00:28] [Server thread/INFO]: System chat: lanrex11 left the game
+[01:00:37] [Server thread/INFO]: System chat: Stopping the server
+[01:00:37] [Server thread/INFO]: Stopping server
+[01:00:37] [Server thread/INFO]: Saving players
+[01:00:37] [Server thread/INFO]: Saving worlds
+[01:00:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:00:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:00:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
