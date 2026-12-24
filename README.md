@@ -1,10 +1,34 @@
+## Flujo rápido de Git
+
+### 1. Descargar cambios remotos
+Descarga y fusiona en local cuando haya más commits en GitHub que en tu copia actual.
+```bash
+git pull
+```
+
+### 2. Guardar cambios en local
+Prepara todos los archivos modificados y crea un commit con un mensaje descriptivo.
+```bash
+git add --all
+git commit -m "Mensaje"
+```
+
+### 3. Subir cambios a GitHub
+Envía los commits locales al repositorio remoto.
+```bash
+git push
+```
+
+---
+
 # mcfw
 
--Ejecutar servidor:
+Herramienta rápida para gestionar el acceso al puerto desde `nftables`, permitiendo o bloqueando IPs concretas.
+
+### Ejecutar servidor
 ```bash
 /usr/lib/jvm/java-27-openjdk/bin/java -Xmx4G -Xms4G -jar server.jar
-``` 
-Herramienta rápida para gestionar el acceso al puerto desde `nftables` permitiendo o bloqueando IPs concretas.
+```
 
 ## Comandos
 
